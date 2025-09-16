@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("vigilant-api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+60c10eaec3c8032e2776505dc6458aa032ec4fdc")]
 [assembly: System.Reflection.AssemblyProductAttribute("vigilant-api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("vigilant-api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
